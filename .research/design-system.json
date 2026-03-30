@@ -1,0 +1,26 @@
+{
+  "colors": {
+    "primary": "#D63031",
+    "secondary": "#FF7675",
+    "accent": "#FDCB6E",
+    "dark": "#B71540",
+    "light": "#FFF0F0"
+  },
+  "fonts": {
+    "heading": "Oswald",
+    "body": "Lato"
+  },
+  "layout": "showcase-gallery",
+  "components": [
+    "hero",
+    "services",
+    "about",
+    "contact",
+    "footer"
+  ],
+  "images": [
+    "Luxury car detailing, showroom shine, #D63031 reflections",
+    "Professional car wash facility, modern equipment, premium service",
+    "Interior car cleaning, leather seats, meticulous attention to detail"
+  ]
+}

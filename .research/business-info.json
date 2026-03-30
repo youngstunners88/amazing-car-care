@@ -1,0 +1,21 @@
+{
+  "businessName": "Amazing Car Care",
+  "category": "auto",
+  "location": "South Africa",
+  "services": [
+    "Car Wash",
+    "Detailing",
+    "Interior Cleaning",
+    "Waxing",
+    "Engine Cleaning"
+  ],
+  "brandColors": {
+    "primary": "#D63031",
+    "secondary": "#FF7675",
+    "accent": "#FDCB6E",
+    "dark": "#B71540",
+    "light": "#FFF0F0"
+  },
+  "tagline": "Drive Clean",
+  "researchDate": "2026-03-30T17:09:54.406Z"
+}
